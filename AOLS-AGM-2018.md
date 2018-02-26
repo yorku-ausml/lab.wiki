@@ -12,11 +12,19 @@ We will have the following presentation:
 | Kunwoo Park          | Ultra-wideband-based Range-Only SLAM for UAV Localization in Outdoor Environment |
 | Zhao Kang            | TBD                                             |
 
-* To presenters: Please, share your poster by 9:00 AM (Feb 27) before printing. Print after reviewing from lab members.
-* 
+* Presenters need to share your poster by 9:00 AM (Feb 27) before printing. Print after reviewing from lab members.
 
-## aaa
 
+## Transportation
+Perhaps, we're going to rent two cars (one for 7 people, the other for 4 people).
+* Kang Zhao will try to rent a car for 7 people.
+* Kunwoo will rent a car for 4 people.
+
+
+## 
+
+
+## 
 
 
 
