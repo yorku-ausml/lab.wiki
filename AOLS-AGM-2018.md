@@ -12,7 +12,8 @@ We will have the following presentation:
 | Kunwoo Park          | Ultra-wideband-based Range-Only SLAM for UAV Localization in Outdoor Environment |
 | Zhao Kang            | TBD                                             |
 
-* SDFSDF
+* To presenters: Please, share your poster by 9:00 AM (Feb 27) before printing. Print after reviewing from lab members.
+* 
 
 ## aaa
 
