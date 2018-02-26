@@ -5,7 +5,7 @@ Scheduled on 3 days: Feb 28 (Wed) / Mar 1 (Thr) / Mar 2 (Fri)
 
 | Presenter        | Title                                           |
 | ---------------- |:------------------------------------------------|
-| Kivanc Babacan   | aaa                                             |
+| Kivanc Babacan   | Contained Planar Extraction in Cluttered Indoor Environments Using Deep Learning |
 | Hadi Hor         | bbb                                             |
 | Leihan Chen      | ccc                                             |
 | Kunwoo Park      | ddd                                             |
