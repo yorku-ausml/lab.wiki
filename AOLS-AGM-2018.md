@@ -16,7 +16,7 @@ Scheduled on 3 days: Feb 28 (Wed) / Mar 1 (Thr) / Mar 2 (Fri) at Niagara
 | Kunwoo            | W/T                   | Done                    |
 | Kang Zhao         | W/T/F                 | Done                    |
 
-* W:Wed, T:Thr, F:Fri
+(W:Wed, T:Thr, F:Fri)
 <br/>
 
 
