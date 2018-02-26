@@ -16,7 +16,7 @@ The guide book is [here](https://github.com/yorku-ausml/announcement/blob/master
 | Pio               | W/T                   | No                      |
 | Ali               | W/T                   | No                      |
 | Kivanc            | W/T/F                 | Done                    |
-| Hadi              | Unknown               | Unknow                  |
+| Hadi              | Unknown               | Unknown                 |
 | Phillip           | W/T/F                 | No                      |
 | Leihan            | W/T/F                 | Done                    |
 | Afnan             | W/T/F                 | Done                    |
