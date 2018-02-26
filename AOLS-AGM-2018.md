@@ -1,4 +1,5 @@
-Scheduled on 3 days: Feb 28 (Wed) / Mar 1 (Thr) / Mar 2 (Fri) at Niagara
+The AOLS AGM 2018 is scheduled on 3 days: Feb 28 (Wed) / Mar 1 (Thr) / Mar 2 (Fri) at Niagara.
+The official website is http://www.aols.org/events/agm-2018
 
 
 ## Attendee
