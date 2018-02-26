@@ -54,7 +54,7 @@ We will rent 4 rooms where 3 people can stay in each room. Kunwoo will book room
 
 
 ## Lab meeting
-On Feb 28 (Wed), after finishing a poster presentation, we will have a lab meeting (around 5:30 PM). Each lab member needs to prepare a 5 minute presentation of research progress. We need to prepare one or two page ppt, and each presentation **must not** exceed **5 minutes**.
+On Feb 28 (Wed), after finishing a poster presentation, we will have a lab meeting (around 5:30 PM). Each lab member needs to prepare a 5 minute presentation of research progress. We need to prepare one or two page ppt, and each presentation **must not** exceed **5 minutes**. After the lab meeting, we will have a dinner.
 <br/>
 <br/>
 
