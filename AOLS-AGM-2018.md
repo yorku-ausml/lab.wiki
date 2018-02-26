@@ -22,7 +22,7 @@ Scheduled on 3 days: Feb 28 (Wed) / Mar 1 (Thr) / Mar 2 (Fri) at Niagara
 
 
 ## Poster presentation
-We will have the following presentation:
+We will have the following presentations:
 
 | Presenter            | Title                                           |
 | -------------------- |:------------------------------------------------|
