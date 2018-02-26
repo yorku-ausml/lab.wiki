@@ -40,7 +40,7 @@ We will have the following presentations:
 ## Transportation
 We're going to rent two cars (one for 7 people, the other for 4 people).
 * Kang Zhao will try to rent a car for 7 people.
-* Kunwoo will rent a car for 4 people.
+* Kunwoo will rent a car for 4 people (Kunwoo, Ali, Pio, Jungwon).
 
 We will depart at **9:00 AM (Feb 28, Wed)** from **the rent car store**. The place of the rent car store will be notified on Feb 27 by Kunwoo and Kang Zhao.
 <br/>
