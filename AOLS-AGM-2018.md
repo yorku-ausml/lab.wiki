@@ -33,7 +33,7 @@ We will have the following presentations:
 | Zhao Kang            | Automatic Building Segmentation from Aerial Images based on Deep Neural Network   |
 | Afnan Ahmad          | Object Recognition using Machine Learning Method and Tagging in Augmented Reality |
 
-* Presenters need to share their poster with lab members by **9:00 AM (Feb 27, Tue)** before printing. Please, print after reviewing from lab members.
+* Presenters need to share their poster with lab members by **9:00 AM (Feb 27, Tue)** before printing. Please, print after reflecting comments from lab members.
 <br/>
 
 
