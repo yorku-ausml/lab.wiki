@@ -56,7 +56,7 @@ We're going to rent two cars (one for 7 people, the other for 4 people).
 * car 2 [host: Kang] : Kang, Leihan, Afnan 
 * car 3 [host: Kunwoo] : Kunwoo, Ali, Pio, Jungwon
 
-We will depart at **9:00 AM (Feb 28, Wed)** from **the rent car store**. The place of the rent car store will be notified on Feb 27 by Kunwoo and Kang Zhao.
+We will depart at **9:00 ~ 9:20 AM (Feb 28, Wed)** from York Univ. 
 <br/>
 <br/>
 
