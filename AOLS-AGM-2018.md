@@ -10,7 +10,7 @@ The guide book is [here](https://github.com/yorku-ausml/announcement/blob/master
 ## Attendee
 | Name              | Day for attending     | Conference Registration |
 | ----------------- |:----------------------|:------------------------|
-| Prof. Sohn        | Unknown               | Unknown                 |
+| Prof. Sohn        | W/T/F                 |                         |
 | Bruce             | W/T/F                 | No                      |
 | Jungwon           | W/T                   | No                      |
 | Pio               | W/T                   | No                      |
