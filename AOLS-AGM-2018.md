@@ -51,7 +51,7 @@ For non presenters, the original registration fee is CAD 450 per person. However
 <br/>
 
 ## Transportation
-We're going to rent two cars (one for 7 people, the other for 4 people).
+We're going to rent three cars.
 * car 1 [host: Bruce] : Bruce, Kivanc, Phillip
 * car 2 [host: Kang] : Kang, Leihan, Afnan 
 * car 3 [host: Kunwoo] : Kunwoo, Ali, Pio, Jungwon
