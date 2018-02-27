@@ -31,6 +31,8 @@ The guide book is [here](https://github.com/yorku-ausml/announcement/blob/master
 ## Poster presentation
 We will have the following presentations:
 
+(You can download each file by clicking a title and press 'Download' button in the newly opened web page.)
+
 | Presenter            | Title                                           |
 | -------------------- |:------------------------------------------------|
 | Kivanc Babacan       | Contained Planar Extraction in Cluttered Indoor Environments Using Deep Learning  |
