@@ -58,11 +58,10 @@ We will depart at **9:00 AM (Feb 28, Wed)** from **the rent car store**. The pla
 We will rent 4 rooms where 3 people can stay in each room. Kunwoo will book rooms, and conference-registered members will make a payment.
 * 3 rooms will be booked for two nights, and one room will be done for one night.
 <br/>
-<br/>
-
 
 ## Food
 Conference-registered members could get lunch and dinner from the conference. For non registered members, it is not clear yet about how they can get the reimbursement.
+<br/>
 <br/>
 <br/>
 
