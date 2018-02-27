@@ -38,7 +38,7 @@ We will have the following presentations:
 | Leihan Chen          | Railway Electrification System Classification from Mobile Laser Scanning Data Using Hierarchical CRF       |
 | Kunwoo Park          | Ultra-wideband-based Range-Only SLAM for UAV Localization in Outdoor Environment  |
 | Zhao Kang            | Automatic Building Segmentation from Aerial Images based on Deep Neural Network   |
-| Afnan Ahmad          | Object Recognition using Machine Learning Method and Tagging in Augmented Reality |
+| Afnan Ahmad          | [Object Recognition using Machine Learning Method and Tagging in Augmented Reality](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS_poster_Afnan.pptx) |
 
 * Presenters need to share their poster with lab members by **9:00 AM (Feb 27, Tue)** before printing. Please, print after reflecting comments from lab members.
 <br/>
