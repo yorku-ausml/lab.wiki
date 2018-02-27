@@ -43,6 +43,10 @@ We will have the following presentations:
 * Presenters need to share their poster with lab members by **9:00 AM (Feb 27, Tue)** before printing. Please, print after reflecting comments from lab members.
 <br/>
 
+## Conference registration
+For non presenters, the original registration fee is CAD 450 per person. However, it might be possible to get free registration, especially only for our lab members. It is not clear yet, and we need to check it at the conference.
+<br/>
+<br/>
 
 ## Transportation
 We're going to rent two cars (one for 7 people, the other for 4 people).
