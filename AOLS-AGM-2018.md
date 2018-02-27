@@ -52,8 +52,9 @@ For non presenters, the original registration fee is CAD 450 per person. However
 
 ## Transportation
 We're going to rent two cars (one for 7 people, the other for 4 people).
-* Kang Zhao will try to rent a car for 7 people.
-* Kunwoo will rent a car for 4 people (Kunwoo, Ali, Pio, Jungwon).
+* car 1 [host: Bruce] : Bruce, Kivanc, Phillip
+* car 2 [host: Kang] : Kang, Leihan, Afnan 
+* car 3 [host: Kunwoo] : Kunwoo, Ali, Pio, Jungwon
 
 We will depart at **9:00 AM (Feb 28, Wed)** from **the rent car store**. The place of the rent car store will be notified on Feb 27 by Kunwoo and Kang Zhao.
 <br/>
@@ -66,6 +67,8 @@ We will rent 4 rooms where 3 people can stay in each room. Kunwoo will book room
 
 The hotel is "**Sheraton On The Falls Hotel**", and its address is **5875 Falls Avenue, Niagara Falls, ON L2G 3K7**.
 <br/>
+<br/>
+
 
 ## Food
 Conference-registered members could get lunch and dinner from the conference. For non registered members, it is not clear yet about how they can get the reimbursement.
@@ -74,8 +77,8 @@ Conference-registered members could get lunch and dinner from the conference. Fo
 <br/>
 
 
-## Lab meeting [Scheduled on 5:30 PM, Feb 28 (Wed)]
-On Feb 28 (Wed), after finishing a poster presentation, we will have a lab meeting (around 5:30 PM). Each lab member needs to prepare a 5 minute presentation of research progress. We need to prepare one or two page ppt, and each presentation **must not** exceed **5 minutes**. After the lab meeting, we will have enjoyable time for dinner.
+## Lab meeting [Scheduled on 7:30 PM(tentative) after dinner, Feb 28 (Wed)]
+On Feb 28 (Wed), after finishing a poster presentation, we will have a dinner. Then, we will have a lab meeting (around 7:30 PM). Prof. Sohn will join in the meeting. Each lab member needs to prepare a 5 minute presentation of research progress. We need to prepare one or two page ppt, and each presentation **must not** exceed **5 minutes**.
 <br/>
 <br/>
 
