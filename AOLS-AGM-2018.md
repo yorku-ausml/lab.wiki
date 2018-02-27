@@ -63,6 +63,8 @@ We will depart at **9:00 AM (Feb 28, Wed)** from **the rent car store**. The pla
 ## Accommodation
 We will rent 4 rooms where 3 people can stay in each room. Kunwoo will book rooms, and conference-registered members will make a payment.
 * 3 rooms will be booked for two nights, and one room will be done for one night.
+
+The hotel is "Sheraton On The Falls Hotel", and its address is 5875 Falls Avenue, Niagara Falls, ON L2G 3K7.
 <br/>
 
 ## Food
