@@ -1,3 +1,7 @@
-[[AOLS-AGM 2018]] (Feb 28, 2018)
+[[AOLS-AGM 2018]]
 
-[[Bruce Farewell Party]] (Mar 16, 2018)
+(Feb 28, 2018)
+
+[[Bruce Farewell Party]] 
+
+(Mar 16, 2018)
