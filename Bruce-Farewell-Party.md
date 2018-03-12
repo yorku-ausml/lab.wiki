@@ -13,8 +13,8 @@
 <br/>
 
 ## Tentative Schedule
-* 12:00 ~ 12:20: Michael Rickard (Thales Canada)
-* 12:20 ~ 12:40: Dr. Bruce Jaewook Jung
-* 12:40 ~ 13:00: Prof. Gunho Sohn
-* 13:00 ~ 14:00: Lunch
+* 12:00 PM - 12:10 PM : Welcome and introduction (Gunho Sohn)
+* 12:10 PM - 12:35 PM : Thales Railway R&D Introduction (Michael Rickard)
+* 12:35 PM - 1:00 PM : Automatic Railway Wayside Object Detection (Bruce Jung)
+* 1:00 PM - 2:00 PM : Lunch
 <br/>
