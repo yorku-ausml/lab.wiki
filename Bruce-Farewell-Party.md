@@ -1,10 +1,10 @@
 ## Preparation
 * Room (PSE 317) reservation [**assignee: Kunwoo**]
 * Rolling paper [**assignee: Afnan**]
-* Present
-* Inviting VIPs [**should be done before Mar 9 (Fri)**]
-* Inviting Michael Rickard (Thales Canada) [**should be done before Mar 9 (Fri)**]
-* Catering: we should know the number of people who will join in the party.
+* Present [**assignee: Kang**]
+* Inviting VIPs [**assignee: Done**]
+* Inviting Michael Rickard (Thales Canada) [**Done**]
+* Catering: [**assignee: prof. Sohn**]
 <br/>
 
 ## Place, Date/Time
