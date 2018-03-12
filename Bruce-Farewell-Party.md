@@ -2,7 +2,7 @@
 * Room (PSE 317) reservation [**assignee: Kunwoo**]
 * Rolling paper [**assignee: Afnan**]
 * Present [**assignee: Kang**]
-* Inviting VIPs [**assignee: Done**]
+* Inviting VIPs [**Done**]
 * Inviting Michael Rickard (Thales Canada) [**Done**]
 * Catering: [**assignee: prof. Sohn**]
 <br/>
