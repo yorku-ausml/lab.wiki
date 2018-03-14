@@ -3,3 +3,7 @@
 
 [[Bruce Farewell Party]] 
 (Mar 16, 2018)
+
+[[Scanning Day]] 
+(Mar 16, 2018)
+
