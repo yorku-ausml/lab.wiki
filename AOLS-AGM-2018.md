@@ -2,7 +2,7 @@ The AOLS AGM 2018 is scheduled on 3 days: Feb 28(Wed) / Mar 1(Thr) / Mar 2(Fri) 
 
 The official website is http://www.aols.org/events/agm-2018
 
-The guide book is [here](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/REGISTRATION%20PACKAGE%202018%20FINAL%202_Penny.pdf).
+The guide book is [here](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/REGISTRATION%20PACKAGE%202018%20FINAL%202_Penny.pdf).
 <br/>
 <br/>
 
