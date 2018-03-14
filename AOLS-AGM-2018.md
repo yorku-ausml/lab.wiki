@@ -35,12 +35,12 @@ We will have the following presentations:
 
 | Presenter            | Title                                           |
 | -------------------- |:------------------------------------------------|
-| Kivanc Babacan       | [Contained Planar Extraction in Cluttered Indoor Environments Using Deep Learning](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS2018_poster_Kivanc.pptx) |
-| Hadi Hor             | [Integrating BIM and GIS models using semantic web technologies and RDF graph databases](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS2018_poster_Hadi.ppt)   |
-| Leihan Chen          | [Railway Electrification System Classification from Mobile Laser Scanning Data Using Hierarchical CRF](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS2018_poster_Leihan.pptx) |
-| Kunwoo Park          | [Ultra-wideband-based Range-Only SLAM for UAV Localization in Outdoor Environment](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS2018_poster_Kunwoo.pptx) |
-| Zhao Kang            | [Automatic Building Segmentation from Aerial Images based on Deep Neural Network](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS2018_poster_KangZhao.pptx)   |
-| Afnan Ahmad          | [Object Recognition using Machine Learning Method and Tagging in Augmented Reality](https://github.com/yorku-ausml/announcement/blob/master/doc_supp/AOLS_poster/AOLS2018_poster_Afnan.pptx) |
+| Kivanc Babacan       | [Contained Planar Extraction in Cluttered Indoor Environments Using Deep Learning](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/AOLS_poster/AOLS2018_poster_Kivanc.pptx) |
+| Hadi Hor             | [Integrating BIM and GIS models using semantic web technologies and RDF graph databases](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/AOLS_poster/AOLS2018_poster_Hadi.ppt)   |
+| Leihan Chen          | [Railway Electrification System Classification from Mobile Laser Scanning Data Using Hierarchical CRF](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/AOLS_poster/AOLS2018_poster_Leihan.pptx) |
+| Kunwoo Park          | [Ultra-wideband-based Range-Only SLAM for UAV Localization in Outdoor Environment](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/AOLS_poster/AOLS2018_poster_Kunwoo.pptx) |
+| Zhao Kang            | [Automatic Building Segmentation from Aerial Images based on Deep Neural Network](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/AOLS_poster/AOLS2018_poster_KangZhao.pptx)   |
+| Afnan Ahmad          | [Object Recognition using Machine Learning Method and Tagging in Augmented Reality](https://github.com/yorku-ausml/event/blob/master/doc/AOLS2018/AOLS_poster/AOLS2018_poster_Afnan.pptx) |
 
 * Presenters need to share their poster with lab members by **9:00 AM (Feb 27, Tue)** before printing. Please, print after reflecting comments from lab members.
 <br/>
