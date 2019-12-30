@@ -35,6 +35,7 @@ You can add a paper that you already reviewed, but want to share it with your la
 I look forward to seeing your active participation in our reading session!
 <br/>
 <br/>
+<br/>
 
 
 ## NIPS (NeurIPS) Live Presentation
@@ -45,6 +46,7 @@ NiPS 2019 presentations are real-timely broadcasting now. Please find the videos
 - https://slideslive.com/neurips#!feed=latest 
 
 Also, please have a look at: https://conftube.com/
+<br/>
 <br/>
 <br/>
 
@@ -71,6 +73,8 @@ Dec 5, 2019
 Please review this workshop https://nikosuenderhauf.github.io/roboticvisionchallenges/iros2019.html
 <br/>
 <br/>
+<br/>
+
 
 
 ## Systematic review on autonomous vehicle
@@ -85,6 +89,7 @@ Dec 5, 2019
 Dec 4, 2019
 
 I am not sure of that you are aware of this conference happening. The International Conference on Point Cloud Processing (PCP) 2019 is now happening in Stuttgart. All presentations are available (http://pcp2019.ifp.uni-stuttgart.de/#schedule). The researchers presenting at this event are the most active scientist in 3D photogrammetry and computer vision. You can find many valuable talks (presentations) from this site. Please download presentation materials which I believe will help your current research works.
+<br/>
 <br/>
 <br/>
 
