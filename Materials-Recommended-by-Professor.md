@@ -101,7 +101,7 @@ Dec 2, 2019
 ## MIT SLAM
 Nov 26, 2019
 
-- https://m.youtube.com/watch?v=rm23cEvQNvE&feature=youtu.be
+- https://youtu.be/rm23cEvQNvE
 <br/>
 <br/>
 
