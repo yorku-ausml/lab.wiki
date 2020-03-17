@@ -138,3 +138,11 @@ Andreas, can you make any comments on this?
 - https://rapidlasso.com/2019/09/15/another-german-state-goes-open-lidar-saxony/amp/
 <br/>
 <br/>
+
+
+## [Paper] Why Having 10,000 Parameters in Your Camera Model is Better Than Twelve
+Mar 16, 2020
+https://arxiv.org/pdf/1912.02908.pdf
+<br/>
+<br/>
+
