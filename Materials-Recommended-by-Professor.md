@@ -1,5 +1,6 @@
 ## Borealis AI Blog - NeurlPS 2019
 Jan 6, 2020
+
 Please visit following link where Borealis AI group reviews important papers presented at NeurlPS 2019 - https://www.borealisai.com/en/blog/neurips-2019-roundup/
 <br/>
 <br/>
@@ -142,6 +143,7 @@ Andreas, can you make any comments on this?
 
 ## [Paper] Why Having 10,000 Parameters in Your Camera Model is Better Than Twelve
 Mar 16, 2020
+
 https://arxiv.org/pdf/1912.02908.pdf
 <br/>
 <br/>
